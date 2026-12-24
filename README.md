@@ -100,7 +100,7 @@ Each picture is a page the skill built. The brands are made up.
 
 ## More from Lookbk
 
-These come from [Lookbk](https://lookbk.dev/?utm_source=github&utm_medium=repo&utm_campaign=landing-skills-readme), which makes free and paid agent skills for website heroes, launch videos and slide decks. More of our free skills are in [lookbk-skills](https://github.com/lookbkdev/lookbk-skills); for the top of the page, see [hero-section-skills-for-claude-code](https://github.com/lookbkdev/hero-section-skills-for-claude-code).
+These come from [Lookbk](https://lookbk.dev/?utm_source=github&utm_medium=repo&utm_campaign=landing-skills-readme), which makes free and paid agent skills for website heroes, launch videos and slide decks. More of our free skills are in [lookbk-skills](https://github.com/lookbkdev/lookbk-skills); for the top of the page, see [hero-section-skills-for-claude-code](https://github.com/lookbkdev/hero-section-skills-for-claude-code); for a launch video, see [launch-video-skill-for-claude-code](https://github.com/lookbkdev/launch-video-skill-for-claude-code).
 
 ## License
 
