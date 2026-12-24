@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#d9d4c7"/>
+<rect x="80" y="40" width="520" height="680" fill="#f6f3ec"/>
+<rect x="600" y="40" width="520" height="680" fill="#f6f3ec"/>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+<rect x="560" y="40" width="40" height="680" fill="url(#g)"/>
+<linearGradient id="h" x1="1" x2="0"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".1"/></linearGradient>
+<rect x="600" y="40" width="40" height="680" fill="url(#h)"/>
+<text x="150" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic" fill="#8a867c">Field Notes</text>
+<rect x="150" y="124" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="141" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="158" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="175" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="192" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="209" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="226" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="243" width="114.01040907111503" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="172" y="260" width="358" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="277" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="294" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="311" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="328" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="345" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="362" width="288.94525823041107" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="172" y="379" width="358" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="396" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="413" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="430" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="447" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="464" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="481" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="498" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="515" width="168.9550785193942" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="172" y="532" width="358" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="549" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="566" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="583" width="154.00467545818756" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="604" width="90" height="1" fill="#8a867c"/>
+<rect x="150" y="622" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="150" y="635" width="252.58042575818504" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<text x="150" y="686" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#8a867c">42</text>
+<text x="670" y="160" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="3" fill="#8a867c">CHAPTER THREE</text>
+<text x="670" y="216" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#1b1a17">The Low Tide</text>
+<rect x="670" y="244" width="40" height="1.5" fill="#1b1a17"/>
+<text x="668" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="74" fill="#1b1a17">W</text>
+<rect x="732" y="286" width="318" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="732" y="305" width="318" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="732" y="324" width="318" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="343" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="360" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="377" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="394" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="411" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="428" width="215.21571781636015" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="692" y="445" width="358" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="462" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="479" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="496" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="513" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="530" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="547" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="564" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="581" width="176.56933956526655" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="692" y="598" width="358" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="615" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="632" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="649" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="666" width="380" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<rect x="670" y="683" width="256.8900734348642" height="5" rx="1" fill="#2d2b27" opacity=".62"/>
+<text x="1050" y="686" font-family="Georgia, 'Times New Roman', serif" font-size="13" text-anchor="end" fill="#8a867c">43</text>
+</svg>
